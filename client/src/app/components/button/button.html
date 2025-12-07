@@ -1,0 +1,16 @@
+<button
+  (click)="clickHandler()"
+  [disabled]="isDisabled() || isLoading()"
+  type="button"
+  class="flex flex-row justify-center w-full mb-5 disabled:opacity-30 bg-blue-900 text-white rounded-md p-2 font-semibold"
+>
+  @if(isLoading()){
+  <div
+    class="w-4 h-4 broder-2 mr-2 border-blue-500 border-2 border-t-transparent rounded-full animate-spin"
+  ></div>
+  } @if(isLoading()){
+  <span class="ml-2">processing .....</span>
+  } @else {
+  <span class="ml-2">{{ text() }}</span>
+  }
+</button>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Chat + Video icon">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#4FACFE"/>
+      <stop offset="1" stop-color="#00F2FE"/>
+    </linearGradient>
+    <filter id="f1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="36" flood-color="#1E7CF5" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- rounded square background -->
+  <rect x="64" y="64" width="896" height="896" rx="180" fill="url(#g1)" filter="url(#f1)"/>
+
+  <!-- chat bubble -->
+  <path d="M256 360c0-122 99-221 221-221h70c122 0 221 99 221 221v94c0 122-99 221-221 221H478l-116 76c-8 5-19-1-19-11V581H256V360z"
+        fill="#ffffff" opacity="0.98"/>
+
+  <!-- camera shape inside bubble -->
+  <g transform="translate(380,320) scale(0.9)">
+    <!-- camera body -->
+    <rect x="48" y="80" width="272" height="168" rx="20" fill="#0F172A"/>
+    <!-- camera lens rounded circle -->
+    <circle cx="184" cy="164" r="52" fill="#ffffff"/>
+    <!-- small viewfinder bump -->
+    <path d="M56 80 L88 40 H152 L180 80 Z" fill="#0F172A"/>
+    <!-- lens inner -->
+    <circle cx="184" cy="164" r="28" fill="#1E293B" opacity="0.9"/>
+    <!-- play triangle to indicate video -->
+    <polygon points="200,146 224,164 200,182" fill="#ffffff" opacity="0.95"/>
+  </g>
+</svg>

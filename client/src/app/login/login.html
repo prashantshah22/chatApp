@@ -1,0 +1,86 @@
+<div class="min-w-screen h-screen bg-white!">
+  <form
+    #userForm="ngForm"
+    (ngSubmit)="login()"
+    class="md:flex justify-center px-20 bg-white gap-10"
+  >
+    <div
+<<<<<<< HEAD
+      class="h-auto w-3/5 hidden md:block"
+=======
+      class="h-auto w-3/5"
+>>>>>>> a404c1fa6181643d463c0ba8479dff5a4944498e
+      style="
+        background-image: url('register.svg');
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-color: white;
+        background-position: bottom;
+      "
+    ></div>
+<<<<<<< HEAD
+    <div class="bg-white my-10 rounded md:w-1/4 w-full flex flex-col gap-3 shadow-sm drop-shadow-md">
+=======
+    <div class="bg-white my-10 rounded w-1/4 flex flex-col gap-3 shadow-sm drop-shadow-md">
+>>>>>>> a404c1fa6181643d463c0ba8479dff5a4944498e
+      <div class="text-center mt-5">
+        <i class="material-icons text-5xl! text-blue-950 bg-white">person</i>
+        <div class="text-2xl my-2 font-medium">SignIn</div>
+      </div>
+      <div class="w-full px-4">
+        <mat-form-field class="w-full" apperance="fill">
+          <mat-label>EMail</mat-label>
+          <input
+            matInput
+            name="email"
+            [(ngModel)]="email"
+            placeholder="EMail"
+            #emailModel="ngModel"
+            required
+          />
+          @if(emailModel.errors?.["required"]){
+          <mat-error>EMail is Required</mat-error>
+          }
+        </mat-form-field>
+        <mat-form-field class="w-full" apperance="fill">
+          <mat-label>Password</mat-label>
+          <input
+            matInput
+            [type]="hide() ? 'text' : 'password'"
+            required
+            name="password"
+            #passwordModel="ngModel"
+            [(ngModel)]="password"
+            placeholder="Password"
+          />
+          @if(passwordModel.errors?.["required"]){
+          <mat-error>Password is Required</mat-error>
+          }
+          <mat-icon matSuffix (click)="togglePassword($event)">
+            {{ hide() ? 'visibility_off' : 'visibility' }}
+          </mat-icon>
+        </mat-form-field>
+<<<<<<< HEAD
+        <app-button
+          (action)="login()"
+          text="LogIn"
+          [isLoading]="authService.isLoading()"
+          [isDisabled]="!userForm.valid"
+        />
+        <p class="font-bold text-xs text-center p-2 mb-2">
+=======
+        <button
+          [disabled]="!userForm.valid"
+          type="submit"
+          class="w-full mb-5 disabled:opacity-30 bg-blue-900 text-white rounded-md p-2 font-semibold"
+        >
+          SignIn
+        </button>
+        <p class="font-bold text-xs text-center">
+>>>>>>> a404c1fa6181643d463c0ba8479dff5a4944498e
+          Don't have an account?<a class="text-blue-500" [routerLink]="'/register'">Register</a>
+        </p>
+      </div>
+    </div>
+  </form>
+</div>
